@@ -1,0 +1,14 @@
+tier S N=120 dx=1000 steps=1200 dt=144.0000 (dtmax 145.1613)
+rep 1: total 0.1335 s | stencil 0.1150 s (86.17%) | reductions 0.0170 s (12.77%) | wind 0.0014 s (1.06%)
+rep 2: total 0.1067 s | stencil 0.0961 s (90.10%) | reductions 0.0095 s (8.89%) | wind 0.0011 s (1.01%)
+rep 3: total 0.2057 s | stencil 0.1879 s (91.33%) | reductions 0.0162 s (7.87%) | wind 0.0016 s (0.80%)
+rep 4: total 0.1275 s | stencil 0.1153 s (90.42%) | reductions 0.0109 s (8.59%) | wind 0.0013 s (0.98%)
+rep 5: total 0.1160 s | stencil 0.1044 s (90.02%) | reductions 0.0104 s (8.99%) | wind 0.0011 s (0.99%)
+tier=S reps=5 min_s=0.1067 cell_updates=1.728e+07 Mcells_per_s=162.0
+tier M N=480 dx=250 steps=5232 dt=33.0275 (dtmax 33.0882)
+rep 1: total 10.3348 s | stencil 10.0791 s (97.53%) | reductions 0.2292 s (2.22%) | wind 0.0264 s (0.26%)
+rep 2: total 9.3918 s | stencil 9.1388 s (97.31%) | reductions 0.2281 s (2.43%) | wind 0.0249 s (0.27%)
+rep 3: total 9.5628 s | stencil 9.3144 s (97.40%) | reductions 0.2236 s (2.34%) | wind 0.0247 s (0.26%)
+rep 4: total 8.0536 s | stencil 7.8264 s (97.18%) | reductions 0.2030 s (2.52%) | wind 0.0241 s (0.30%)
+rep 5: total 11.7146 s | stencil 11.4345 s (97.61%) | reductions 0.2528 s (2.16%) | wind 0.0272 s (0.23%)
+tier=M reps=5 min_s=8.0536 cell_updates=1.205e+09 Mcells_per_s=149.7
